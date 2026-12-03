@@ -10,15 +10,21 @@
 
 ## 七个栏目，哪些已有正文
 
-| 栏目 | 路径 | 现状 |
-| --- | --- | --- |
-| [工商联简介](src/views/IntroView.vue) | `/intro` | 首页默认进入此处，包含机构简介、职能和组织概况 |
-| [工商联章程](src/views/ConstitutionView.vue) | `/constitution` | 已写入静态章程正文和分章标题 |
-| [领导](src/views/LeadershipView.vue) | `/leadership` | 占位页 |
-| [办公室](src/views/OfficeView.vue) | `/office` | 占位页 |
-| [会员部](src/views/MemberView.vue) | `/member` | 占位页 |
-| [经济联络部](src/views/EconomicView.vue) | `/economic` | 占位页 |
-| [韶关市民营企业服务中心](src/views/ServiceView.vue) | `/service` | 占位页 |
+**已有正文**
+
+- **[工商联简介](src/views/IntroView.vue)**　`/intro`。首页默认进入此处，包含机构简介、职能和组织概况。
+- **[工商联章程](src/views/ConstitutionView.vue)**　`/constitution`。已写入静态章程正文和分章标题。
+
+<details>
+<summary>查看五个预留栏目及路由</summary>
+
+- [领导](src/views/LeadershipView.vue)　`/leadership`
+- [办公室](src/views/OfficeView.vue)　`/office`
+- [会员部](src/views/MemberView.vue)　`/member`
+- [经济联络部](src/views/EconomicView.vue)　`/economic`
+- [韶关市民营企业服务中心](src/views/ServiceView.vue)　`/service`
+
+</details>
 
 占位页只有标题和空白内容区。正文随前端源码保存。顶部搜索尚未接入逻辑，页脚的地址和备案号也是占位内容。
 
@@ -30,9 +36,9 @@
 
 ## 读懂栏目状态
 
-第一次查看可以从「韶商总商会简介」开始，再进入「总商会章程」。简介可以读到背景与职能；章程的主要内容按章节和条款排版，更适合检查窄屏正文与长页阅读。顶部还列出五个预留栏目，当前源码为它们提供路由、标题和空正文，可用上表逐项核对。
+第一次查看可以从「韶商总商会简介」开始，再进入「总商会章程」。简介可以读到背景与职能；章程的主要内容按章节和条款排版，更适合检查窄屏正文与长页阅读。顶部还列出五个预留栏目，当前源码为它们提供路由、标题和空正文，可展开上面的清单逐项核对。
 
-如果要给预留栏目补原稿，可以从表中直达对应 Vue 文件，用现有简介和章程检查页头、正文和页脚之间的间距，再从折叠菜单回到章程。对外部署前，核对正文和占位联系方式是否已换成准备发布的内容。
+如果要给预留栏目补原稿，可以从清单直达对应 Vue 文件，用现有简介和章程检查页头、正文和页脚之间的间距，再从折叠菜单回到章程。对外部署前，核对正文和占位联系方式是否已换成准备发布的内容。
 
 ## 本地运行
 
