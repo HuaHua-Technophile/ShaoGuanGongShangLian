@@ -2,7 +2,7 @@
 
 <a name="韶关市工商联前端"></a>
 
-# 🏛️ 韶关市工商联前端
+# 🏛️ 韶关市工商联
 
 <p align="center">
   <a href="#七个栏目哪些已有正文">
@@ -20,7 +20,7 @@
 
 <a name="七个栏目哪些已有正文"></a>
 
-## 📋 七个栏目，哪些已有正文
+## 📋 查看栏目状态
 
 - **[工商联简介](src/views/IntroView.vue)**。从默认的 `/intro` 读到机构简介、职能与组织概况。
 - **[工商联章程](src/views/ConstitutionView.vue)**。在 `/constitution` 查看分章排版及静态正文。
