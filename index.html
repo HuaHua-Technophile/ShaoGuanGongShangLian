@@ -2,12 +2,41 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+  <meta name="darkreader-lock">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffffff">
+  <script>
+    (() => {
+      const key = 'appearance:' + location.pathname.replace(/index[.]html$/, '');
+      const media = matchMedia('(prefers-color-scheme: dark)');
+      let mode;
+      try { mode = localStorage.getItem(key); } catch {}
+      if (!['light', 'dark'].includes(mode)) mode = 'auto';
+      function apply() {
+        const dark = mode === 'auto' ? media.matches : mode === 'dark';
+        document.documentElement.dataset.scheme = dark ? 'dark' : 'light';
+        document.querySelector('meta[name=color-scheme]').content = dark ? 'dark' : 'only light';
+        document.querySelector('meta[name=theme-color]').content = dark ? '#151719' : '#ffffff';
+      }
+      apply();
+      media.addEventListener('change', apply);
+      document.addEventListener('DOMContentLoaded', () => {
+        const select = document.getElementById('appearance');
+        select.value = mode;
+        select.hidden = false;
+        select.addEventListener('change', () => {
+          mode = select.value;
+          try { localStorage.setItem(key, mode); } catch {}
+          apply();
+        });
+      });
+    })();
+  </script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f7f5ec">
 <title>韶关市工商联门户前端｜项目介绍</title>
 <meta name="description" content="一个 Vue 3 门户前端源码项目。从已编写的简介和章程，读到七个栏目路由、响应式导航和本地运行方法。">
 <link rel="canonical" href="https://huahua-technophile.github.io/ShaoGuanGongShangLian/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=scheme1">
 <link rel="icon" href="assets/icon.png" type="image/png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
@@ -34,7 +63,8 @@
    <a href="#implementation">源码</a>
    <a href="#local">运行</a>
    <a class="github" href="https://github.com/HuaHua-Technophile/ShaoGuanGongShangLian">GitHub<span aria-hidden="true"> ↗</span></a>
-  </nav>
+    <select hidden id="appearance" aria-label="配色"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select>
+      </nav>
  </div>
 </header>
 <main id="main" tabindex="-1">
