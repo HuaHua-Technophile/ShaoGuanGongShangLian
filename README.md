@@ -1,20 +1,30 @@
-<a name="韶关市工商联网站前端"></a>
-
-<a name="韶关市工商联前端"></a>
-
-# 🏛️ 韶关市工商联
-
 <p align="center">
   <a href="#七个栏目哪些已有正文">
     <img src="docs/showcase/readme-overview-v3.jpg" alt="韶关市工商联前端的栏目状态示意。两项已录入、五项为预留入口；右侧是本机章程页截图。" width="960">
   </a>
 </p>
 
+<h1 align="center"><a name="韶关市工商联网站前端"></a><a name="韶关市工商联前端"></a><a name="️-韶关市工商联"></a>🏛️ 韶关市工商联</h1>
+
+<div align="center">
+  <a href="#guide-4"><img alt="Vue 3" src="https://img.shields.io/badge/Vue%203-6252ac?style=flat-square"></a>
+  <a href="#guide-3"><img alt="栏目状态" src="https://img.shields.io/badge/%E6%A0%8F%E7%9B%AE%E7%8A%B6%E6%80%81-087c90?style=flat-square"></a>
+  <a href="#guide-2"><img alt="章程预览" src="https://img.shields.io/badge/%E7%AB%A0%E7%A8%8B%E9%A2%84%E8%A7%88-7250bd?style=flat-square"></a>
+</div>
+
+<table>
+<tr><td>
+
 这个 Vue 3 前端用统一的导航呈现组织简介、章程和部门栏目。**七个入口中，简介与章程已录入正文，其余五个预留。** 下面可看当前章程界面，再到源码核对路由和内容的位置。
 
-[**项目介绍**](https://huahua-technophile.github.io/ShaoGuanGongShangLian/) · [查看章程图](#本机预览)
+<div align="center">
 
-[栏目现状](#七个栏目哪些已有正文) · [本地运行](#本地运行) · [源码入口](#读源码)
+[**项目介绍**](https://huahua-technophile.github.io/ShaoGuanGongShangLian/) · [查看章程图](#本机预览)<br>[栏目现状](#七个栏目哪些已有正文) · [本地运行](#本地运行) · [源码入口](#读源码)
+
+</div>
+
+</td></tr>
+</table>
 
 <sub>章程片段截自本机运行的前端。项目信息、完整章程与联系方式请以官方渠道为准。</sub>
 
@@ -40,6 +50,8 @@
 
 <a name="本机预览"></a>
 
+<a name="guide-2"></a>
+
 ## 🖼️ 本机预览
 
 [![本机运行的章程页面局部，可见栏目名、正文标题与总则小节](docs/showcase/constitution-local.png)](docs/showcase/constitution-local.png)
@@ -47,6 +59,8 @@
 点图可放大。本机截图取章程正文区域，适合检查文本层次、章节距离和长页阅读。
 
 <a name="读懂栏目状态"></a>
+
+<a name="guide-3"></a>
 
 ## 🧭 读懂栏目状态
 
@@ -57,6 +71,8 @@
 3. 为预留栏目准备正文时，从上方清单找到对应 Vue 文件。用现有简介或章程作排版参照，再核对将要对外发布的地址、备案号与联系方式。
 
 <a name="本地运行"></a>
+
+<a name="guide-4"></a>
 
 ## 🛠️ 本地运行
 
