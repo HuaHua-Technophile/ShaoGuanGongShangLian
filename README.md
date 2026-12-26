@@ -1,6 +1,6 @@
 <p align="center">
   <a href="#七个栏目哪些已有正文">
-    <img src="docs/showcase/readme-overview-v3.jpg" alt="韶关市工商联前端的栏目状态示意。两项已录入、五项为预留入口；右侧是本机章程页截图。" width="960">
+    <img src="https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ShaoGuanGongShangLian@main/docs/showcase/readme-overview-v3.jpg" alt="韶关市工商联前端的栏目状态示意。两项已录入、五项为预留入口；右侧是本机章程页截图。" width="960">
   </a>
 </p>
 
