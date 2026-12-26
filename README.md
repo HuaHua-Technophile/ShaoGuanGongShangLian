@@ -12,10 +12,11 @@
   <a href="#guide-2"><img alt="章程预览" src="https://img.shields.io/badge/%E7%AB%A0%E7%A8%8B%E9%A2%84%E8%A7%88-7250bd?style=flat-square"></a>
 </div>
 
-<table>
-<tr><td>
+<div align="center">
 
 这个 Vue 3 前端用统一的导航呈现组织简介、章程和部门栏目。**七个入口中，简介与章程已录入正文，其余五个预留。** 下面可看当前章程界面，再到源码核对路由和内容的位置。
+
+</div>
 
 <div align="center">
 
@@ -23,10 +24,11 @@
 
 </div>
 
-</td></tr>
-</table>
+<div align="center">
 
 <sub>章程片段截自本机运行的前端。项目信息、完整章程与联系方式请以官方渠道为准。</sub>
+
+</div>
 
 <a name="七个栏目哪些已有正文"></a>
 
@@ -54,9 +56,17 @@
 
 ## 🖼️ 本机预览
 
-[![本机运行的章程页面局部，可见栏目名、正文标题与总则小节](docs/showcase/constitution-local.png)](docs/showcase/constitution-local.png)
+<div align="center">
+
+[![本机运行的章程页面局部，可见栏目名、正文标题与总则小节](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ShaoGuanGongShangLian@main/docs/showcase/constitution-local.png)](https://cdn.jsdelivr.net/gh/HuaHua-Technophile/ShaoGuanGongShangLian@main/docs/showcase/constitution-local.png)
+
+</div>
+
+<div align="center">
 
 点图可放大。本机截图取章程正文区域，适合检查文本层次、章节距离和长页阅读。
+
+</div>
 
 <a name="读懂栏目状态"></a>
 
